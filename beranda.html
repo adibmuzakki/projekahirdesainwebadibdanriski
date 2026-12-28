@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beranda - BusKita</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/beranda.css">
+</head>
+
+<body>
+
+    <!-- Bagian Navbar -->
+    <header class="navbar">
+
+        <a class="logo" href="beranda.html">
+            <span>B</span>BusKita
+        </a>
+
+        <nav class="nav-links">
+            <a class="active" href="beranda.html">Beranda</a>
+            <a href="cari-bus.html">Cari Bus</a>
+            <a href="pesanan-saya.html">Pesanan Saya</a>
+        </nav>
+
+        <div class="nav-actions" id="navActions">
+            <a class="btn btn-light" href="login.html">Masuk</a>
+        </div>
+
+    </header>
+
+
+    <!-- Bagian Konten Utama -->
+    <main class="container">
+
+        <section class="hero">
+
+            <div>
+                <span class="tag">SISTEM PEMESANAN TIKET BUS</span>
+
+                <h1>
+                    Perjalanan nyaman<br>
+                    <span>dimulai dari sini.</span>
+                </h1>
+
+                <p>
+                    BusKita membantu kamu mencari jadwal bus,
+                    memilih tempat duduk, dan memesan tiket
+                    dengan cara yang mudah.
+                </p>
+
+                <a class="btn btn-green" href="cari-bus.html">
+                    Cari Tiket Sekarang
+                </a>
+            </div>
+
+            <!-- Gambar Bus -->
+            <div class="hero-art">
+                <img src="images/bus.png" alt="Gambar Bus BusKita">
+            </div>
+
+        </section>
+
+
+        <!-- Informasi Website -->
+        <section class="quick-info">
+
+            <div class="card">
+                <span class="muted">Jadwal bus</span>
+                <strong id="totalJadwal">0</strong>
+            </div>
+
+            <div class="card">
+                <span class="muted">Rute perjalanan</span>
+                <strong>Antarkota</strong>
+            </div>
+
+            <div class="card">
+                <span class="muted">Layanan</span>
+                <strong>Setiap hari</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Cara Pemesanan -->
+        <section style="margin-top:35px">
+
+            <span class="tag">CARA PEMESANAN</span>
+
+            <h2 class="title">Pesan tiket dalam 3 langkah</h2>
+
+            <div class="quick-info">
+
+                <div class="card">
+                    <b>1. Cari bus</b>
+                    <p class="muted">
+                        Pilih kota asal, tujuan, dan tanggal.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <b>2. Pilih kursi</b>
+                    <p class="muted">
+                        Tentukan tempat duduk yang tersedia.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <b>3. Simpan tiket</b>
+                    <p class="muted">
+                        Lihat kode pesanan di halaman pesanan.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Bagian Footer -->
+    <footer class="footer">
+        <b>BusKita</b>
+        <span>Proyek pembelajaran HTML, CSS, dan JavaScript.</span>
+    </footer>
+
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

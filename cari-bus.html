@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cari Bus - BusKita</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/cari-bus.css">
+</head>
+
+<body>
+    <header class="navbar"><a class="logo" href="beranda.html"><span> B </span>BusKita</a>
+        <nav class="nav-links"><a class="" href="beranda.html">Beranda</a><a class="active" href="cari-bus.html">Cari
+                Bus</a><a class="" href="pesanan-saya.html">Pesanan Saya</a></nav>
+        <div class="nav-actions" id="navActions"><a class="btn btn-light" href="login.html">Masuk</a></div>
+    </header>
+    <main class="container">
+        <section class="card search-box"><span class="tag">CARI PERJALANAN</span>
+            <h1 class="title">Mau pergi ke mana?</h1>
+            <p class="muted">Isi data perjalanan di bawah untuk melihat jadwal bus.</p>
+            <form id="searchForm" class="form-row">
+                <div class="field"><label for="asal">Kota asal</label><select class="form-control" id="asal"
+                        required></select></div>
+                <div class="field"><label for="tujuan">Kota tujuan</label><select class="form-control" id="tujuan"
+                        required></select></div>
+                <div class="field"><label for="tanggal">Tanggal berangkat</label><input class="form-control" type="date"
+                        id="tanggal" required></div>
+                <div><button class="btn btn-green" type="submit">Cari Bus</button></div>
+            </form>
+        </section>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:15px">
+            <h2 class="title">Jadwal tersedia</h2><span class="muted" id="jumlahHasil"></span>
+        </div>
+        <div class="bus-list" id="hasilBus"></div>
+    </main>
+    <footer class="footer"><b>BusKita</b><span>Proyek pembelajaran HTML, CSS, dan JavaScript.</span></footer>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

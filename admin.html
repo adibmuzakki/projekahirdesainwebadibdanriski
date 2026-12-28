@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin BusKita</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+    <header class="navbar"><a class="logo" href="beranda.html"><span> B </span>BusKita</a>
+        <nav class="nav-links"><a class="" href="beranda.html">Beranda</a><a class="" href="cari-bus.html">Cari
+                Bus</a><a class="" href="pesanan-saya.html">Pesanan Saya</a></nav>
+        <div class="nav-actions" id="navActions"><a class="btn btn-light" href="login.html">Masuk</a></div>
+    </header>
+    <main class="admin-wrap"><span class="tag">HALAMAN ADMIN</span>
+        <h1 class="title">Dashboard pengelola</h1>
+        <p class="muted">Admin dapat melihat jadwal dan transaksi pemesanan.</p>
+        <div class="stats" id="stats"></div>
+        <section class="card">
+            <h2>Tambah jadwal bus</h2>
+            <form id="busForm" class="form-row">
+                <div class="field"><label>Nama bus</label><input class="form-control" id="namaBus" required></div>
+                <div class="field"><label>Kota asal</label><input class="form-control" id="kotaAsal" required></div>
+                <div class="field"><label>Kota tujuan</label><input class="form-control" id="kotaTujuan" required></div>
+                <div class="field"><label>Tanggal</label><input class="form-control" id="tglBus" type="date" required>
+                </div>
+                <div class="field"><label>Jam</label><input class="form-control" id="jamBus" type="time" required></div>
+                <div class="field"><label>Harga tiket</label><input class="form-control" id="hargaBus" type="number"
+                        min="1000" required></div>
+                <div class="field"><label>Jumlah kursi</label><input class="form-control" id="kursiBus" type="number"
+                        min="1" value="20" required></div>
+                <div><button class="btn btn-green">Simpan jadwal</button></div>
+            </form>
+        </section>
+        <h2>Data jadwal bus</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bus</th>
+                        <th>Rute</th>
+                        <th>Tanggal</th>
+                        <th>Jam</th>
+                        <th>Harga</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="busRows"></tbody>
+            </table>
+        </div>
+        <h2>Data pemesanan</h2>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kode</th>
+                        <th>Nama</th>
+                        <th>Rute</th>
+                        <th>Kursi</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="orderRows"></tbody>
+            </table>
+        </div>
+    </main>
+    <script src="js/app.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>
